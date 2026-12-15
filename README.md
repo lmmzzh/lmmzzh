@@ -1,4 +1,4 @@
-# Hi, I'm ZZH
+# Hi, I'm Hugo
 
 I build practical AI coding workflows for real software projects.
 
