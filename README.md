@@ -1,15 +1,19 @@
 # Hi, I’m Hugo
 
-I’m a senior iOS engineer building open-source tools for AI-assisted mobile development.
+[简体中文](https://github.com/lmmzzh/lmmzzh/blob/main/README.zh-CN.md)
 
-When an agent changes a subscription screen, how do we check that purchase behavior stayed intact? My projects help developers set boundaries, review the diff, and record what still needs testing.
+**Code with AI. Stay in control.** I’m a senior iOS engineer building open-source tools for AI-assisted mobile development.
+
+Say you ask an agent to change a subscription screen. Did it also change who can buy a plan? Here’s how I set boundaries, check the diff and decide what still needs testing.
+
+![Four mobile development tools in action. Set up project rules, plan a change, spot an extra edit and trace a late callback.](assets/overview.gif)
 
 ## Choose a starting point
 
-- **Plan a mobile change** · [ShipGuard](https://github.com/lmmzzh/shipguard) — Define scope, review risk, and decide what to verify.
-- **Review a diff** · [PatchTrail](https://github.com/lmmzzh/patchtrail) — Inspect iOS and Flutter changes and generate a handoff.
-- **Set up a repository** · [Codex Workflow Kit](https://github.com/lmmzzh/codex-workflow-kit) — Share project instructions with Codex and Claude Code.
-- **Debug an iOS app** · [iOS AI Collaboration Skills](https://github.com/lmmzzh/ios-ai-collaboration-skills) — Trace state, layout, and localization issues in native apps.
+- [Codex Workflow Kit](https://github.com/lmmzzh/codex-workflow-kit) · Set up Codex and Claude Code without overwriting your project instructions.
+- [ShipGuard](https://github.com/lmmzzh/shipguard) · Define what can change and which behaviors need a device test.
+- [PatchTrail](https://github.com/lmmzzh/patchtrail) · Review iOS and Flutter changes, flag files outside the task and prepare a handoff.
+- [iOS AI Collaboration Skills](https://github.com/lmmzzh/ios-ai-collaboration-skills) · Investigate state, layout and localization issues in native apps.
 
 ## Engineering notes
 
