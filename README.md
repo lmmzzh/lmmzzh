@@ -2,7 +2,9 @@
 
 [简体中文](https://github.com/lmmzzh/lmmzzh/blob/main/README.zh-CN.md)
 
-**Code with AI. Stay in control.** I’m a senior iOS engineer sharing open-source tools and hands-on UI guides.
+**Turn ideas into useful things.**
+
+I’m a senior iOS engineer and independent product creator. I build open-source tools and interactive guides for mobile developers.
 
 ## Design mobile interfaces
 
