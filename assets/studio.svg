@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -7 808 394" width="808" height="394" role="img" aria-labelledby="title desc">
+  <title id="title">Mobile UI Design Studio</title>
+  <desc id="desc">Three views of the same recordings. Search a list, resume a recording, or read a summary.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#fff2db"/><stop offset="1" stop-color="#ffc188"/>
+    </linearGradient>
+    <linearGradient id="ink" x2=".75" y2="1">
+      <stop stop-color="#364942"/><stop offset="1" stop-color="#142922"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#905732" opacity=".26"/>
+    </pattern>
+    <path id="wave" d="M0 -6v12 M10 -14v28 M20 -8v16 M30 -21v42 M40 -29v58 M50 -18v36 M60 -9v18 M70 -17v34 M80 -25v50 M90 -10v20 M100 -17v34 M110 -33v66 M120 -23v46 M130 -8v16 M140 -16v32 M150 -10v20 M160 -5v10" fill="none" stroke-width="6" stroke-linecap="round"/>
+    <clipPath id="played"><rect class="progress" x="-5" y="-38" width="105" height="76"/></clipPath>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .progress { animation: play 4s ease-out both }
+        @keyframes play { from { transform: translateX(-78px) } to { transform: translateX(0) } }
+      }
+    </style>
+  </defs>
+  <rect width="800" height="380" fill="url(#paper)" rx="30"/>
+  <rect width="800" height="380" fill="url(#grid)" rx="30"/>
+  <text x="36" y="63" font-family="Helvetica Neue,Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="-1.45" fill="#26352f">Mobile UI Design Studio</text>
+  <circle cx="738" cy="49" r="26" fill="#243a31"/>
+  <path d="M729 58l18-18m-18 0h18v18" stroke="#fff2db" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Search -->
+  <g transform="translate(52 118) rotate(-4 109 111)">
+    <rect width="222" height="223" rx="25" y="9" fill="#97461f" opacity=".16"/>
+    <rect width="222" height="223" rx="25" fill="#fffdf6" stroke="#dba778" stroke-width="2"/>
+    <rect x="20" y="21" width="182" height="41" rx="20" fill="#eeeae0"/>
+    <g fill="none" stroke-linecap="round">
+      <path stroke="#364a42" stroke-width="4" d="M49 41a8 8 0 1 1-16 0a8 8 0 1 1 16 0M47 47l7 7"/>
+      <path stroke="#a6aaa1" stroke-width="6" d="M72 42h65"/>
+      <path stroke="#34453e" stroke-width="10" d="M69 92h84M69 136h65M69 180h92"/>
+      <path stroke="#bec3b8" stroke-width="6" d="M68 108h54M68 152h72M68 196h60"/>
+    </g>
+    <g fill="#cfe5d4"><circle cx="38" cy="99" r="18"/><circle cx="38" cy="187" r="18"/></g>
+    <circle cx="38" cy="143" r="18" fill="#ff995c"/>
+    <path fill="#2e453a" d="M33 91l13 8-13 8zM33 135l13 8-13 8zM33 179l13 8-13 8z"/>
+  </g>
+  <!-- Summary -->
+  <g transform="translate(526 118) rotate(4 111 111)">
+    <rect width="222" height="223" rx="25" y="9" fill="#97461f" opacity=".16"/>
+    <rect width="222" height="223" rx="25" fill="#fffdf6" stroke="#dba778" stroke-width="2"/>
+    <path d="M25 57v-9q0-24 25-26v10q-13 2-13 10h13v15zm36 0v-9q0-24 25-26v10q-13 2-13 10h13v15z" fill="#cc6035"/>
+    <path d="M25 115h146" stroke-width="21" stroke="#ffda94"/>
+    <path d="M29 87h159M29 115h129M29 143h94" fill="none" stroke="#41554b" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="40" cy="186" r="16" fill="#2f4b40"/>
+    <path fill="#fff" d="M36 178l12 8-12 8z"/>
+    <use href="#wave" transform="translate(73 186) scale(.73 .41)" stroke="#859987"/>
+  </g>
+  <!-- Resume playback -->
+  <g transform="translate(281 96)">
+    <rect width="238" height="254" rx="30" y="9" fill="#773d23" opacity=".21"/>
+    <rect width="238" height="254" rx="30" fill="url(#ink)"/>
+    <g transform="translate(39 76)">
+      <use href="#wave" stroke="#788b7d"/>
+      <use href="#wave" stroke="#ffab70" clip-path="url(#played)"/>
+    </g>
+    <circle cx="119" cy="179" r="40" fill="#ffad70"/>
+    <path d="M109 160l28 19-28 19z" fill="#21352d"/>
+    <path d="M44 168v22M63 168l-16 11 16 11zM194 168v22M175 168l16 11-16 11z" fill="#e8efe6" stroke="#e8efe6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
